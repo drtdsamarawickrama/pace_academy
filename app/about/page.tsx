@@ -3,7 +3,7 @@ import { Award, Compass, Eye, ShieldCheck, Target, TrendingUp, Users } from "luc
 export default function About() {
   return (
     <div className="flex flex-col w-full">
-      
+
       {/* Page Header */}
       <section className="bg-brand-primary text-white py-16 lg:py-20 text-center relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-brand-primary to-brand-secondary opacity-90" />
@@ -20,13 +20,13 @@ export default function About() {
       <section className="bg-white py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-6 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            
+
             {/* Left Side: Statement */}
             <div className="lg:col-span-7 space-y-6">
               <h2 className="text-3xl font-bold text-brand-primary">
                 "Move Your Career Forward"
               </h2>
-              <p className="text-lg text-slate-600 leading-relaxed">
+              <p className=" text-slate-600 leading-relaxed">
                 PACE Academy is dedicated to developing confident, skilled and future-ready professionals. We provide practical, high-quality masterclasses that help learners strengthen their competencies and excel in both academic and workplace environments.
               </p>
               <p className="text-slate-600 leading-relaxed">
@@ -66,7 +66,7 @@ export default function About() {
       <section className="bg-slate-50 py-16 lg:py-20">
         <div className="mx-auto max-w-7xl px-6 sm:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            
+
             {/* Vision Card */}
             <div className="rounded-2xl border border-slate-200/60 bg-white p-8 shadow-sm flex items-start gap-5">
               <div className="rounded-xl bg-brand-light p-3.5 text-brand-secondary shrink-0">

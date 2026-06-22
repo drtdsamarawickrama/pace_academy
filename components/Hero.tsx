@@ -1,81 +1,162 @@
+"use client";
+
+import { useState, useEffect } from "react";
 import Link from "next/link";
-import { Award, ArrowRight, BookOpen, Briefcase } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight, BookOpen, Briefcase, Award } from "lucide-react";
+import FeatureCards from "./FeatureCards";
+
+const slides = [
+  {
+    title: "Move Your Career Forward",
+    highlight: "Forward",
+    subtitle: "Practical, industry-focused masterclasses in Finance, Marketing, Labour Law, Business Analytics & Event Management.",
+    btnText: "Explore Courses",
+    btnLink: "/courses?category=professional",
+    icon: Briefcase,
+    badge: "Professional Competencies",
+    bgClass: "from-brand-primary via-slate-900 to-brand-secondary"
+  },
+  {
+    title: "Empower Your Academic Research",
+    highlight: "Academic Research",
+    subtitle: "Build publication-grade research frameworks. Master SPSS, NVivo, SmartPLS and advanced qualitative/quantitative methodologies.",
+    btnText: "Research Masterclasses",
+    btnLink: "/courses?category=academic",
+    icon: BookOpen,
+    badge: "Postgraduate & Academic Focus",
+    bgClass: "from-slate-950 via-brand-primary to-brand-accent"
+  },
+  {
+    title: "Strengthen Your Real-World Skills",
+    highlight: "Real-World Skills",
+    subtitle: "Learn directly from qualified state university lecturers and senior industry leaders with 100% practical, hands-on projects.",
+    btnText: "Enroll Now",
+    btnLink: "/contact",
+    icon: Award,
+    badge: "100% Practical Orientation",
+    bgClass: "from-brand-secondary via-slate-900 to-brand-primary"
+  }
+];
 
 export default function Hero() {
+  const [current, setCurrent] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrent((prev) => (prev + 1) % slides.length);
+    }, 5000);
+    return () => clearInterval(timer);
+  }, []);
+
+  const handlePrev = () => {
+    setCurrent((prev) => (prev === 0 ? slides.length - 1 : prev - 1));
+  };
+
+  const handleNext = () => {
+    setCurrent((prev) => (prev + 1) % slides.length);
+  };
+
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-brand-light via-white to-white py-20 lg:py-32">
-      {/* Background Decorative Circles */}
-      <div className="absolute top-0 right-0 -z-10 h-72 w-72 rounded-full bg-brand-accent/5 blur-3xl" />
-      <div className="absolute bottom-0 left-0 -z-10 h-96 w-96 rounded-full bg-brand-secondary/5 blur-3xl" />
+    <div className="w-full bg-slate-50/50 pb-16">
 
-      <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:grid lg:grid-cols-12 lg:gap-8">
-        <div className="lg:col-span-7 flex flex-col justify-center space-y-6">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-secondary/10 px-3 py-1 text-xs font-semibold text-brand-secondary">
-            <Award className="h-3.5 w-3.5" /> Sri Lanka's Trusted Skill Development Partner
-          </span>
-          <h1 className="text-4xl font-extrabold tracking-tight text-brand-primary sm:text-5xl lg:text-6xl">
-            Move Your Career <span className="text-brand-secondary">Forward</span>
-          </h1>
-          <p className="text-lg text-slate-600 max-w-xl">
-            PACE Academy is built to help ambitious professionals and students strengthen their skills and stay competitive in today's fast-moving world. We offer practical, industry-focused masterclasses designed to build real competencies you can apply immediately.
-          </p>
-          <div className="flex flex-wrap gap-4 pt-2">
-            <Link
-              href="/courses"
-              className="inline-flex items-center gap-2 rounded-full bg-brand-secondary px-6 py-3.5 text-base font-semibold text-white shadow hover:bg-brand-primary transition-all hover:scale-105"
-            >
-              Explore Master Classes
-              <ArrowRight className="h-5 w-5" />
-            </Link>
-            <Link
-              href="/about"
-              className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-6 py-3.5 text-base font-semibold text-slate-700 shadow-sm hover:bg-slate-50 transition-all hover:scale-105"
-            >
-              Learn More
-            </Link>
-          </div>
+      {/* 1. SLIDESHOW CONTAINER */}
+      <section className="relative w-full h-[420px] bg-slate-950 overflow-hidden select-none">
+        <div className="relative w-full h-full">
+          {slides.map((slide, index) => {
+            const isActive = index === current;
+            const Icon = slide.icon;
+            return (
+              <div
+                key={index}
+                className={`absolute inset-0 w-full h-full flex items-center bg-gradient-to-br ${slide.bgClass} transition-opacity duration-1000 ease-in-out ${isActive ? "opacity-100 z-10" : "opacity-0 z-0"
+                  }`}
+              >
+                {/* Background abstract patterns */}
+                <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-[size:24px_24px] pointer-events-none" />
+                <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_-10%,#3b82f61a,transparent)] pointer-events-none" />
+
+                <div className="mx-auto max-w-7xl px-6 sm:px-8 w-full z-20">
+                  <div className="max-w-3xl space-y-6 text-left pb-10">
+
+                    {/* Badge */}
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 px-3.5 py-1.5 text-xs font-semibold text-brand-accent tracking-wide uppercase">
+                      <Icon className="h-3.5 w-3.5" /> {slide.badge}
+                    </span>
+
+                    {/* Headline */}
+                    <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl leading-tight">
+                      {slide.title.split(slide.highlight)[0]}
+                      <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-white block sm:inline">
+                        {slide.highlight}
+                      </span>
+                      {slide.title.split(slide.highlight)[1]}
+                    </h1>
+
+                    {/* Subtitle */}
+                    <p className="text-sm sm:text-base lg:text-lg text-gray-300 max-w-2xl leading-relaxed">
+                      {slide.subtitle}
+                    </p>
+
+                    {/* CTA Buttons */}
+                    <div className="flex flex-wrap gap-4 pt-2">
+                      <Link
+                        href={slide.btnLink}
+                        className="inline-flex items-center gap-2 rounded-full bg-brand-secondary px-6 py-3 text-sm font-bold text-white shadow-lg hover:bg-white hover:text-brand-primary transition-all duration-300 hover:scale-[1.03]"
+                      >
+                        {slide.btnText}
+                        <ArrowRight className="h-4.5 w-4.5" />
+                      </Link>
+                      <Link
+                        href="/about"
+                        className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 backdrop-blur-sm px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-white hover:text-brand-primary transition-all duration-300 hover:scale-[1.03]"
+                      >
+                        Learn More
+                      </Link>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            );
+          })}
         </div>
 
-        {/* Banner Graphic / Right side stats */}
-        <div className="mt-16 lg:mt-0 lg:col-span-5 flex items-center justify-center">
-          <div className="relative rounded-2xl border border-slate-100 bg-white p-8 shadow-xl w-full max-w-md">
-            <div className="absolute -top-4 -left-4 rounded-xl bg-brand-primary p-3 text-white shadow-lg">
-              <BookOpen className="h-6 w-6" />
-            </div>
-            <h3 className="text-lg font-bold text-brand-primary mb-4 pt-2">Our Competency Tracks</h3>
-            <div className="space-y-4">
-              <div className="flex items-start gap-4">
-                <div className="mt-1 rounded-lg bg-blue-50 p-2 text-brand-secondary">
-                  <Award className="h-5 w-5" />
-                </div>
-                <div>
-                  <h4 className="font-semibold text-slate-800">Academic Masterclasses</h4>
-                  <p className="text-sm text-slate-500">Research foundations, Quantitative, Qualitative, SPSS, NVivo & SmartPLS.</p>
-                </div>
-              </div>
-              <div className="flex items-start gap-4">
-                <div className="mt-1 rounded-lg bg-blue-50 p-2 text-brand-secondary">
-                  <Briefcase className="h-5 w-5" />
-                </div>
-                <div>
-                  <h4 className="font-semibold text-slate-800">Professional Training</h4>
-                  <p className="text-sm text-slate-500">Finance for non-finance, Marketing, Labor Law, Business Analytics & Events.</p>
-                </div>
-              </div>
-            </div>
-            <div className="mt-6 border-t border-slate-100 pt-6 grid grid-cols-2 gap-4 text-center">
-              <div>
-                <p className="text-2xl font-bold text-brand-secondary">100%</p>
-                <p className="text-xs text-slate-500 font-medium">Practical Focus</p>
-              </div>
-              <div>
-                <p className="text-2xl font-bold text-brand-secondary">Expert</p>
-                <p className="text-xs text-slate-500 font-medium">State University Faculty</p>
-              </div>
-            </div>
-          </div>
+        {/* Navigation Arrows */}
+        <button
+          onClick={handlePrev}
+          className="absolute left-4 top-1/2 -translate-y-1/2 z-30 p-2.5 rounded-full bg-black/25 text-white hover:bg-brand-secondary border border-white/10 transition-all hover:scale-105"
+          aria-label="Previous Slide"
+        >
+          <ChevronLeft className="h-6 w-6" />
+        </button>
+        <button
+          onClick={handleNext}
+          className="absolute right-4 top-1/2 -translate-y-1/2 z-30 p-2.5 rounded-full bg-black/25 text-white hover:bg-brand-secondary border border-white/10 transition-all hover:scale-105"
+          aria-label="Next Slide"
+        >
+          <ChevronRight className="h-6 w-6" />
+        </button>
+
+        {/* Dot Indicators */}
+        <div className="absolute bottom-16 left-0 right-0 z-30 flex justify-center gap-3">
+          {slides.map((_, index) => (
+            <button
+              key={index}
+              onClick={() => setCurrent(index)}
+              className={`h-2.5 rounded-full transition-all ${index === current ? "w-8 bg-brand-accent" : "w-2.5 bg-white/40 hover:bg-white"
+                }`}
+              aria-label={`Go to slide ${index + 1}`}
+            />
+          ))}
         </div>
+      </section>
+
+      {/*  FEATURE CARDS  */}
+      <div className="mt-30">
+        <FeatureCards />
       </div>
-    </section>
+
+
+    </div>
   );
 }

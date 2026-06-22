@@ -3,11 +3,15 @@
 :root {
   --background: #ffffff;
   --foreground: #111827;
-  
-  --brand-primary: #002060;    /* Deep Navy Blue from logo */
-  --brand-secondary: #0070C0;  /* Bright Blue from buttons/accents */
-  --brand-accent: #00A2E8;     /* Cyan/Light Blue from logo bulb */
-  --brand-light: #F0F4F8;      /* Very soft light blue for borders/bg */
+
+  --brand-primary: #002060;
+  /* Deep Navy Blue from logo */
+  --brand-secondary: #0070C0;
+  /* Bright Blue from buttons/accents */
+  --brand-accent: #00A2E8;
+  /* Cyan/Light Blue from logo bulb */
+  --brand-light: #F0F4F8;
+  /* Very soft light blue for borders/bg */
 }
 
 @theme {
@@ -25,4 +29,3 @@ body {
   font-family: var(--font-sans), system-ui, sans-serif;
   scroll-behavior: smooth;
 }
-

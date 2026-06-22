@@ -157,25 +157,35 @@ const courses = [
   },
   {
     id: "finance-non-finance",
-    title: "Finance for Non-Finance Professionals",
+    title: "Finance for Non-Finance Managers",
     category: "professional",
     duration: "1 Day (Masterclass)",
     instructor: "Chartered Accountant & Finance Director",
-    description: "Equip non-finance managers with essential financial knowledge to interpret numbers, manage budgets, and make profitable decisions.",
+    description: "Equip non-finance managers with the essential financial knowledge required to understand numbers, interpret financial information and make sound decisions in their daily roles.",
     objectives: [
       "Understand the fundamental concepts and language of business finance",
-      "Interpret key financial statements (Income Statement, Balance Sheet, Cash Flow Statement)",
-      "Recognize the financial impact of everyday operational decisions",
+      "Interpret financial statements such as the Income Statement, Balance Sheet and Cash Flow Statement",
+      "Recognize the financial impact of day-to-day business decisions",
       "Apply basic financial ratios to assess organizational performance",
-      "Improve budgeting, cost control, and strategic decision making"
+      "Improve budgeting and cost-control decision making",
+      "Strengthen communication with finance teams and senior management"
     ],
-    for: ["Marketing & Sales Managers", "HR Managers", "Operations & Supply Chain Managers", "Project Managers", "Entrepreneurs & Business Owners", "Engineers, Administrators & Legal Officers"],
+    for: [
+      "Marketing and Sales Managers",
+      "HR Managers",
+      "Operations and Supply Chain Managers",
+      "Project Managers and Coordinators",
+      "Entrepreneurs and Business Owners",
+      "Engineers, Administrators and Legal Officers",
+      "Any professional who handles budgets or makes operational decisions"
+    ],
     highlights: [
-      "Role of finance in business operations",
-      "Understanding double-entry, assets, and liabilities",
+      "Understanding the role of finance in business",
+      "Key financial statements and how they work",
+      "Costs, revenues and profit: what every manager must know",
       "Ratio analysis for non-finance professionals",
-      "Budgeting, forecasting, and cash flow control",
-      "Analyzing cost-volume-profit (CVP) relations"
+      "Budgeting, forecasting and cost control",
+      "How everyday decisions affect company financials"
     ]
   },
   {
@@ -184,21 +194,30 @@ const courses = [
     category: "professional",
     duration: "1 Day (Masterclass)",
     instructor: "Legal Counsel & Employment Law Attorney",
-    description: "A clear, accessible overview of Sri Lankan labour law, rights, and compliance procedures for managers and business owners.",
+    description: "This practical one-day training programme provides a clear and accessible overview of the key principles of Sri Lankan labour law for managers, supervisors and professionals.",
     objectives: [
       "Understand the core principles of Sri Lankan labour law",
-      "Recognize employer and employee rights, statutory terms, and obligations",
-      "Apply regulations relating to hiring, contracts, and employment types",
-      "Navigate leave entitlements, working hours, and statutory benefits (EPF/ETF/Gratuity)",
-      "Handle disciplinary inquiries and termination in a legally compliant manner"
+      "Recognize employer and employee rights and obligations",
+      "Apply regulations related to hiring, termination and contract management",
+      "Navigate leave entitlements, working hours and statutory benefits",
+      "Handle disciplinary procedures in a legally compliant manner",
+      "Strengthen decision making and documentation related to HR practices"
     ],
-    for: ["HR Managers & Executives", "Line Managers & Supervisors", "Entrepreneurs & Small Business Owners", "Administrators & Office Managers"],
+    for: [
+      "HR Managers and Executives",
+      "Line Managers and Supervisors",
+      "Entrepreneurs and Business Owners",
+      "Administrators and Office Managers",
+      "Project Managers and Coordinators",
+      "Anyone involved in managing people or HR processes"
+    ],
     highlights: [
-      "Overview of Sri Lankan labour regulations (Shop & Office Act, Industrial Disputes Act)",
-      "Employment contract requirements and types (Fixed-term, Permanent, Casual)",
-      "Leave calculations, working hours, and overtime regulations",
-      "Termination procedures, redundancies, and disciplinary action guidelines",
-      "Conducting fair domestic inquiries"
+      "Overview of Sri Lankan labour regulations",
+      "Types of employment and contract requirements",
+      "Working hours, leave and statutory entitlements",
+      "Termination procedures and legal considerations",
+      "Disciplinary actions and documentation",
+      "Avoiding common compliance mistakes"
     ]
   },
   {
@@ -207,21 +226,30 @@ const courses = [
     category: "professional",
     duration: "1 Day (Masterclass)",
     instructor: "Industry Analytics Consultant",
-    description: "Learn the fundamentals of data-driven business decisions and KPIs, explained in clear, simple Sinhala.",
+    description: "Learn how to use data effectively to support day-to-day management activities and key analytical concepts, delivered entirely in Sinhala.",
     objectives: [
       "Understand the fundamentals of business analytics and its importance",
-      "Learn how to interpret basic data patterns, trends, and key performance indicators (KPIs)",
-      "Use simple analytical tools to support day-to-day business operations",
-      "Identify data insights that improve marketing, finance, operations, and HR outcomes",
-      "Build confidence in presenting data-driven recommendations to management"
+      "Learn how to interpret basic data, trends and performance indicators",
+      "Use simple analytical tools to support business decision making",
+      "Identify insights that improve operations, marketing, finance and HR outcomes",
+      "Build confidence in using data to communicate findings and recommendations",
+      "Apply practical techniques relevant to real business environments"
     ],
-    for: ["Managers & Executives in any industry", "Entrepreneurs & Small Business Owners", "Sales, Marketing & Operations Staff", "Students seeking analytic competencies"],
+    for: [
+      "Managers and Executives in any industry",
+      "Entrepreneurs and Small Business Owners",
+      "Sales, Marketing and Operations Staff",
+      "HR and Administration Professionals",
+      "Students and early-career professionals seeking analytical skills",
+      "Anyone who prefers learning analytics in Sinhala"
+    ],
     highlights: [
-      "Introduction to descriptive, predictive, and prescriptive analytics",
-      "Understanding KPIs and performance dashboards",
-      "Identifying patterns and seasonal trends in data",
-      "Practical data tools (Excel formulas and data visualizations)",
-      "Case studies from the Sri Lankan business context"
+      "Introduction to business analytics",
+      "Understanding data, KPIs and performance dashboards",
+      "Identifying patterns and trends for better decisions",
+      "Using basic analytical tools and techniques",
+      "Practical examples from Sri Lankan business contexts",
+      "Presenting simple insights with clarity"
     ]
   },
   {
@@ -230,21 +258,31 @@ const courses = [
     category: "professional",
     duration: "1 Day (Masterclass)",
     instructor: "Senior Event Director",
-    description: "A practical guide to the planning process, supplier coordination, and risk management of corporate and social events.",
+    description: "This practical one-day training programme provides a clear introduction to the fundamentals of event planning and execution lifecycle, supplier coordination, and risk management.",
     objectives: [
-      "Understand the essential stages of event planning and execution lifecycle",
-      "Develop creative event concepts aligned with target audiences",
-      "Manage budgets, vendor negotiations, and supplier logistics",
-      "Identify potential event risks and implement solid contingency plans",
-      "Coordinate event-day schedules and lead coordination teams"
+      "Understand the essential stages of event planning and execution",
+      "Develop event concepts that align with objectives and target audiences",
+      "Manage budgets, suppliers and logistical arrangements",
+      "Identify risks and implement effective contingency planning",
+      "Coordinate teams and stakeholders for smooth event delivery",
+      "Evaluate event performance and gather feedback for improvement"
     ],
-    for: ["Marketing & PR Teams", "HR & Admin Staff", "Guest Relations Executives", "Entrepreneurs & Freelance Coordinators"],
+    for: [
+      "Marketing and Corporate Communication Teams",
+      "HR and Administration Staff",
+      "Front Office and Guest Relations Executives",
+      "Entrepreneurs and Small Business Owners",
+      "Students and early-career professionals interested in event management",
+      "Anyone involved in organizing corporate or social events"
+    ],
     highlights: [
-      "Setting event objectives and scope definitions",
-      "Creating event layouts, concepts, and themes",
-      "Supplier management, checklists, and timelines",
-      "Risk assessment, safety, and crowd coordination",
-      "Post-event feedback collections and reporting"
+      "Understanding the event planning process",
+      "Setting objectives and defining target audiences",
+      "Creating event concepts and themes",
+      "Supplier management and budget control",
+      "Event logistics and on-site coordination",
+      "Risk management and contingency planning",
+      "Post-event evaluation and reporting"
     ]
   },
   {
@@ -253,21 +291,30 @@ const courses = [
     category: "professional",
     duration: "1 Day (Intensive)",
     instructor: "Corporate Strategist & Venture Builder",
-    description: "An intensive boot camp using frameworks like SWOT, PESTEL, and Porter's Five Forces to build competitive startup roadmaps.",
+    description: "An intensive boot camp designed to help entrepreneurs understand core strategy principles and apply them to build competitive startups.",
     objectives: [
-      "Understand business strategy and strategic thinking frameworks",
-      "Assess internal organizational capabilities and external market conditions",
-      "Identify high-value market opportunities, competitive advantages, and risks",
-      "Develop clear value propositions and competitive positioning",
-      "Construct a practical, actionable strategic roadmap for business growth"
+      "Understand the fundamentals of business strategy and strategic thinking",
+      "Assess internal strengths and external market conditions effectively",
+      "Identify strategic opportunities, competitive advantages and risks",
+      "Develop clear value propositions and positioning for the business",
+      "Make informed decisions on growth, diversification and resource allocation",
+      "Build a practical strategic roadmap for short- and medium-term progress"
     ],
-    for: ["Entrepreneurs & Startup Founders", "Small & Medium Business Owners", "Corporate Development Managers", "Professionals launching new ventures"],
+    for: [
+      "Entrepreneurs and startup founders",
+      "Small and medium business owners",
+      "Managers preparing to launch new business units",
+      "Professionals transitioning into entrepreneurship",
+      "Anyone involved in developing business strategy or growth plans"
+    ],
     highlights: [
-      "Core principles of business strategy and execution",
-      "Analyzing customers, competitors, and industry ecosystems",
-      "Business Model Canvas (BMC) and value propositions",
-      "Strategic tools: SWOT, PESTEL, Porter's Five Forces",
-      "Setting KPIs and monitoring growth milestones"
+      "What strategy really means in a business context",
+      "Understanding customers, competition and market dynamics",
+      "Business models and value proposition design",
+      "Strategic tools such as SWOT, PESTEL and Porter's Five Forces",
+      "Growth strategies and competitive positioning",
+      "Turning strategy into actionable plans",
+      "Case studies and practical exercises for real businesses"
     ]
   }
 ];
