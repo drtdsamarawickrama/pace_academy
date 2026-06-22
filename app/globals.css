@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #111827;
+  
+  --brand-primary: #002060;    /* Deep Navy Blue from logo */
+  --brand-secondary: #0070C0;  /* Bright Blue from buttons/accents */
+  --brand-accent: #00A2E8;     /* Cyan/Light Blue from logo bulb */
+  --brand-light: #F0F4F8;      /* Very soft light blue for borders/bg */
+}
+
+@theme {
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-light: var(--brand-light);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  scroll-behavior: smooth;
+}
+
