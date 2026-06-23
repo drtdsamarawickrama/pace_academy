@@ -7,7 +7,7 @@ export default function GlobalLoading() {
       {/* Shimmering Hero Banner Placeholder */}
       <div className="relative w-full h-[420px] bg-slate-900 flex items-center overflow-hidden">
         {/* Soft background grid pattern */}
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-[size:24px_24px] pointer-events-none" />
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-size-[24px_24px] pointer-events-none" />
         
         <div className="max-w-7xl mx-auto px-6 sm:px-8 w-full space-y-6 z-10">
           {/* Badge skeleton */}

@@ -14,7 +14,8 @@ const slides = [
     btnLink: "/courses?category=professional",
     icon: Briefcase,
     badge: "Professional Competencies",
-    bgClass: "from-brand-primary via-slate-900 to-brand-secondary"
+    bgClass: "from-brand-primary via-slate-900 to-brand-secondary",
+    image: "/hero_1.png"
   },
   {
     title: "Empower Your Academic Research",
@@ -24,7 +25,8 @@ const slides = [
     btnLink: "/courses?category=academic",
     icon: BookOpen,
     badge: "Postgraduate & Academic Focus",
-    bgClass: "from-slate-950 via-brand-primary to-brand-accent"
+    bgClass: "from-slate-950 via-brand-primary to-brand-accent",
+    image: "/hero_2.png"
   },
   {
     title: "Strengthen Your Real-World Skills",
@@ -34,7 +36,8 @@ const slides = [
     btnLink: "/register",
     icon: Award,
     badge: "100% Practical Orientation",
-    bgClass: "from-brand-secondary via-slate-900 to-brand-primary"
+    bgClass: "from-brand-secondary via-slate-900 to-brand-primary",
+    image: "/hero_3.png"
   }
 ];
 
@@ -71,9 +74,22 @@ export default function Hero() {
                 className={`absolute inset-0 w-full h-full flex items-center bg-linear-to-br ${slide.bgClass} transition-opacity duration-1000 ease-in-out ${isActive ? "opacity-100 z-10" : "opacity-0 z-0"
                   }`}
               >
+                {/* Background Image (covers entire slide background) */}
+                {slide.image && (
+                  <>
+                    <img
+                      src={slide.image}
+                      alt=""
+                      className="absolute inset-0 w-full h-full object-cover pointer-events-none z-0"
+                    />
+                    {/* Dark gradient overlay for text legibility */}
+                    <div className="absolute inset-0 bg-linear-to-r from-slate-950/90 via-slate-900/60 to-transparent z-10" />
+                  </>
+                )}
+
                 {/* Background abstract patterns */}
-                <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-size-[24px_24px] pointer-events-none" />
-                <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_-10%,#3b82f61a,transparent)] pointer-events-none" />
+                <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-size-[24px_24px] pointer-events-none z-10" />
+                <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_-10%,#3b82f61a,transparent)] pointer-events-none z-10" />
 
                 <div className="mx-auto max-w-7xl px-6 sm:px-8 w-full z-20">
                   <div className="max-w-3xl space-y-6 text-left pb-10">

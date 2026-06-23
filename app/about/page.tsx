@@ -28,15 +28,21 @@ export default function About() {
 
       {/* Page Header */}
       <section className="relative w-full h-[420px] flex items-center justify-center text-center overflow-hidden bg-brand-primary text-white">
-        <div className="absolute inset-0 bg-linear-to-r from-brand-primary to-brand-secondary opacity-90" />
+        {/* Background Image */}
+        <img
+          src="/about_1.png"
+          alt=""
+          className="absolute inset-0 w-full h-full object-cover pointer-events-none z-0"
+        />
+        <div className="absolute inset-0 bg-linear-to-r from-brand-primary/86 to-brand-secondary/76 z-10" />
         {/* Background abstract patterns to match Hero slider */}
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-size-[24px_24px] pointer-events-none" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_-10%,#3b82f61a,transparent)] pointer-events-none" />
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-size-[24px_24px] pointer-events-none z-10" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_-10%,#3b82f61a,transparent)] pointer-events-none z-10" />
         
-        <div className="relative mx-auto max-w-4xl px-6 sm:px-8 space-y-4 z-10">
+        <div className="relative mx-auto max-w-4xl px-6 sm:px-8 space-y-4 z-20">
           <span className="text-sm font-semibold uppercase tracking-wider text-brand-accent">Get to Know Us</span>
-          <h1 className="text-3xl font-extrabold tracking-tight sm:text-5xl">About PACE Academy</h1>
-          <p className="text-lg text-slate-300 max-w-xl mx-auto">
+          <h1 className="text-3xl font-extrabold tracking-tight sm:text-5xl drop-shadow-md">About PACE Academy</h1>
+          <p className="text-lg text-slate-200 max-w-xl mx-auto drop-shadow-sm">
             Sri Lanka's premier training hub for advanced academic research foundations and high-impact professional mastery.
           </p>
         </div>

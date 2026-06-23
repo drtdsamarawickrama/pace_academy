@@ -7,7 +7,7 @@ export default function AboutLoading() {
       {/* Header Placeholder */}
       <div className="relative w-full h-[420px] bg-brand-primary flex items-center justify-center overflow-hidden">
         {/* Soft background grid pattern */}
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-[size:24px_24px] pointer-events-none" />
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-size-[24px_24px] pointer-events-none" />
         
         <div className="max-w-4xl px-6 sm:px-8 w-full text-center space-y-4 z-10">
           <Skeleton className="h-4 w-32 bg-white/10 rounded-full mx-auto" />
