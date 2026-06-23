@@ -1,0 +1,397 @@
+[
+  {
+    "id": "research-foundations",
+    "title": "Mastering Research Foundations: A Practical Guide to Academic Research",
+    "category": "academic",
+    "duration": "6 Weeks (Online)",
+    "instructor": "Senior University Professor",
+    "description": "This course provides a comprehensive introduction to research methodology for students engaged in academic projects, dissertations or thesis work. It focuses on building a clear understanding of how to design, plan and execute research in a structured and academically sound manner. Through practical explanations, real examples and guided activities, learners will gain essential knowledge in developing research proposals, selecting methods, analyzing data and presenting findings effectively. The course serves as a strong foundation for anyone looking to improve their research skills and confidence.",
+    "objectives": [
+      "Understand the fundamentals and purpose of academic research.",
+      "Identify and structure clear research problems, questions and objectives.",
+      "Distinguish between qualitative, quantitative and mixed-method approaches.",
+      "Develop a logical and defendable research design.",
+      "Select suitable sampling, data collection and data analysis techniques.",
+      "Apply academic writing standards, referencing and ethical research practices.",
+      "Structure a research proposal aligned with academic expectations.",
+      "Present findings in a clear and academically appropriate manner."
+    ],
+    "for": [
+      "Undergraduate students preparing for final-year projects.",
+      "Postgraduate students working on research proposals, theses or dissertations.",
+      "Early-career professionals or researchers seeking a foundational understanding of research.",
+      "Anyone needing structured guidance on developing and conducting academic research."
+    ],
+    "highlights": [
+      "Module 1: Introduction to Research and the Research Process",
+      "Module 2: Developing the Research Problem, Questions and Objectives",
+      "Module 3: Literature Review and Theoretical Frameworks",
+      "Module 4: Research Design and Methodological Choices",
+      "Module 5: Sampling Techniques and Data Sources",
+      "Module 6: Data Collection Methods and Instruments",
+      "Module 7: Data Analysis Basics (Quantitative and Qualitative)",
+      "Module 8: Research Ethics, Academic Writing and Proposal Development"
+    ]
+  },
+  {
+    "id": "quantitative-research",
+    "title": "Quantitative Research: Tools, Techniques and Insights",
+    "category": "academic",
+    "duration": "4 Weeks (Online)",
+    "instructor": "Qualified Academia (State University Lecturer)",
+    "description": "This course provides a comprehensive, practical understanding of quantitative research for students and professionals who want to design statistically sound studies and interpret data with accuracy. It covers the essential principles of measurement, sampling, data collection, statistical testing and data interpretation. The sessions focus on simplifying complex concepts and guiding learners on how to apply quantitative tools in real academic and professional research scenarios. By the end, participants will be able to design robust quantitative studies and confidently handle numerical data for evidence-based decision making.",
+    "objectives": [
+      "Understand the core concepts and logic of quantitative research.",
+      "Translate research problems into measurable variables and hypotheses.",
+      "Design questionnaires and structured instruments aligned with research objectives.",
+      "Select appropriate sampling methods and determine sample sizes.",
+      "Apply essential statistical techniques for data analysis.",
+      "Interpret statistical outputs to draw sound conclusions.",
+      "Present quantitative findings using clear visuals and narratives.",
+      "Strengthen academic writing and reporting skills for quantitative studies."
+    ],
+    "for": [
+      "Undergraduate and postgraduate students conducting quantitative research.",
+      "Professionals involved in analytics, surveys or data-driven projects.",
+      "Early researchers who want structured guidance on quantitative design and analysis.",
+      "Anyone seeking to strengthen numerical and statistical analysis skills."
+    ],
+    "highlights": [
+      "Module 1: Foundations of Quantitative Research",
+      "Module 2: Research Problems, Hypotheses and Measurement",
+      "Module 3: Survey Design and Data Collection Instruments",
+      "Module 4: Sampling Strategies and Sample Size Determination",
+      "Module 5: Preparing Data for Analysis",
+      "Module 6: Descriptive Statistics and Data Visualization",
+      "Module 7: Inferential Statistics and Hypothesis Testing",
+      "Module 8: Reporting Quantitative Findings"
+    ]
+  },
+  {
+    "id": "qualitative-research",
+    "title": "Mastering Qualitative Inquiry and Analysis",
+    "category": "academic",
+    "duration": "4 Weeks (Online)",
+    "instructor": "Qualitative Research Expert",
+    "description": "This course provides a clear and practical foundation in qualitative research for students and professionals who need to explore human experiences, perspectives and behaviours in depth. It helps learners understand how to design a qualitative study, collect rich data through interviews and observations, and analyse findings systematically. Through a balanced mix of concepts, examples and guided activities, the course enables participants to develop the confidence and skills required to conduct high-quality qualitative research in academic and professional environments.",
+    "objectives": [
+      "Understand the purpose, nature and strengths of qualitative research.",
+      "Identify suitable qualitative approaches based on research objectives.",
+      "Conduct effective interviews, focus groups and observations.",
+      "Apply systematic coding and thematic analysis.",
+      "Ensure credibility, dependability and trustworthiness in research.",
+      "Manage and organize qualitative data efficiently.",
+      "Present qualitative findings in a structured, compelling manner.",
+      "Develop a clear and coherent qualitative research proposal."
+    ],
+    "for": [
+      "Undergraduate and postgraduate students conducting qualitative studies.",
+      "Researchers exploring human behaviour, perceptions or lived experiences.",
+      "Professionals in marketing, HR, public sector, community development and social research.",
+      "Anyone seeking a strong foundation in qualitative inquiry and analysis."
+    ],
+    "highlights": [
+      "Module 1: Introduction to Qualitative Research",
+      "Module 2: Qualitative Research Designs and Approaches",
+      "Module 3: Developing the Research Problem and Questions",
+      "Module 4: Data Collection Techniques",
+      "Module 5: Managing Qualitative Data",
+      "Module 6: Coding and Thematic Analysis",
+      "Module 7: Validity, Ethics and Reflexivity in Qualitative Research",
+      "Module 8: Writing and Presenting Qualitative Findings"
+    ]
+  },
+  {
+    "id": "spss-mastery",
+    "title": "Hands-On SPSS: From Basics to Advanced Analytics",
+    "category": "academic",
+    "duration": "8 Days (Masterclass)",
+    "instructor": "State University Lecturer",
+    "description": "This masterclass is designed for learners who want to gain practical, real-world experience using SPSS for data analysis. The sessions focus heavily on hands-on activities, live demonstrations and guided exercises using actual datasets. Participants will learn how to prepare data, run statistical tests and interpret outputs in a way that supports strong academic writing and decision making. The course blends essential theory with step-by-step practice, ensuring that learners develop both confidence and competence in SPSS.",
+    "objectives": [
+      "Navigate SPSS confidently and understand its core functions.",
+      "Import, clean and prepare datasets for analysis.",
+      "Perform essential descriptive and inferential statistical tests.",
+      "Interpret SPSS output tables and charts accurately.",
+      "Present results in an academically acceptable format.",
+      "Apply SPSS techniques directly to research, assignments or thesis work.",
+      "Analyse real datasets through guided practical sessions."
+    ],
+    "for": [
+      "Undergraduate and postgraduate students using SPSS for projects, dissertations or thesis work.",
+      "Early-stage researchers who require practical training in statistical analysis.",
+      "Professionals handling survey data or business intelligence tasks.",
+      "Anyone looking to strengthen their applied data analysis skills through hands-on practice."
+    ],
+    "highlights": [
+      "Module 1: Getting Started with SPSS",
+      "Module 2: Data Cleaning and Preparation",
+      "Module 3: Descriptive Statistics and Data Visualization",
+      "Module 4: Testing Relationships (Correlation and Chi-Square)",
+      "Module 5: Comparing Groups (t-tests and ANOVA)",
+      "Module 6: Regression Analysis for Prediction",
+      "Module 7: Reliability and Factor Analysis",
+      "Module 8: Reporting SPSS Findings"
+    ]
+  },
+  {
+    "id": "nvivo-mastery",
+    "title": "NVivo Mastery for Qualitative Data Analysis",
+    "category": "academic",
+    "duration": "3 Days (Intensive)",
+    "instructor": "Certified NVivo Trainer",
+    "description": "This masterclass is designed for learners who want to strengthen their qualitative analysis skills using NVivo. The sessions focus on practical, step-by-step guidance that helps participants organize data, code transcripts, build themes and generate insights directly within the software. Using real examples and hands-on exercises, the course demonstrates how NVivo can simplify complex qualitative research tasks and improve the accuracy, depth and credibility of analysis. By the end of the masterclass, participants will be able to manage qualitative data efficiently and produce well-structured, evidence-based findings.",
+    "objectives": [
+      "Navigate NVivo confidently and understand its key functions.",
+      "Import and organize qualitative data such as interviews, focus groups and documents.",
+      "Conduct manual and software-assisted coding.",
+      "Generate themes through efficient coding strategies.",
+      "Use NVivo tools such as queries, nodes, classifications and visualizations.",
+      "Manage large volumes of qualitative data effectively.",
+      "Present qualitative insights using NVivo-generated outputs.",
+      "Apply NVivo techniques directly to dissertations, theses and professional research."
+    ],
+    "for": [
+      "Undergraduate and postgraduate students conducting qualitative studies.",
+      "Researchers using interviews, focus groups or open-ended surveys.",
+      "Professionals in HR, social sciences, marketing, community development and policy research.",
+      "Anyone looking to elevate their qualitative analysis through hands-on software training."
+    ],
+    "highlights": [
+      "Module 1: Introduction to NVivo and Qualitative Data Management",
+      "Module 2: Importing and Preparing Data",
+      "Module 3: Fundamentals of Coding",
+      "Module 4: Advanced Coding Techniques",
+      "Module 5: Working with Queries and Searches",
+      "Module 6: Data Visualization in NVivo",
+      "Module 7: Ensuring Trustworthiness Using NVivo Tools",
+      "Module 8: Reporting and Exporting Findings"
+    ]
+  },
+  {
+    "id": "smartpls",
+    "title": "SmartPLS for Research: A Practical Approach to Structural Equation Modeling",
+    "category": "academic",
+    "duration": "4 Days (Masterclass)",
+    "instructor": "Structural Equation Modeling Expert",
+    "description": "This masterclass is designed for learners who want to apply Structural Equation Modeling (SEM) using SmartPLS in their academic or professional research. The sessions focus on hands-on practice, guiding participants through model building, assessing measurement validity, running structural models and interpreting outputs. Using real datasets and step-by-step demonstrations, this course simplifies complex SEM concepts and enables participants to conduct high-quality quantitative research with confidence.",
+    "objectives": [
+      "Understand the fundamentals of PLS-SEM and how it differs from CB-SEM.",
+      "Build measurement and structural models using SmartPLS.",
+      "Assess reliability and validity of constructs.",
+      "Apply path modelling and bootstrapping techniques.",
+      "Interpret SmartPLS outputs clearly for academic writing.",
+      "Conduct mediation, moderation and multi-group analysis (MGA).",
+      "Use SmartPLS for thesis, dissertation or publication-quality research."
+    ],
+    "for": [
+      "Undergraduate and postgraduate students using SEM in their dissertations.",
+      "Early-stage researchers and academics looking to strengthen their quantitative analysis skills.",
+      "Professionals analysing customer behaviour, HR metrics, service quality or organizational performance.",
+      "Anyone seeking practical, hands-on training in SmartPLS."
+    ],
+    "highlights": [
+      "Module 1: Introduction to PLS-SEM and SmartPLS",
+      "Module 2: Building Measurement Models",
+      "Module 3: Assessing Measurement Model Quality",
+      "Module 4: Developing Structural Models",
+      "Module 5: Bootstrapping and Hypothesis Testing",
+      "Module 6: Mediation and Moderation Analysis",
+      "Module 7: Multi-Group Analysis (MGA) and Advanced Features",
+      "Module 8: Reporting and Presenting SEM Results"
+    ]
+  },
+  {
+    "id": "marketing-non-marketing",
+    "title": "Marketing for Non-Marketing Practitioners",
+    "category": "professional",
+    "duration": "1 Day (Masterclass)",
+    "instructor": "Senior Marketing Consultant",
+    "description": "According to Prof. Haney Hansen \"Marketing involves the design of the products acceptable to the consumers and the conduct of those activities which facilitate the transfer of ownership between seller and buyer.\" This comprehensive one-day training programme is designed to provide non-marketing practitioners with a greater understanding of marketing and its key concepts and strategies with practical insights.",
+    "objectives": [
+      "Understand the role of marketing as an organizational function",
+      "Describe the marketing process",
+      "Select target markets for company products and services",
+      "Identify variables that makeup product and service marketing mix",
+      "Design an integrated marketing mix"
+    ],
+    "for": [
+      "Accountants and Finance Managers",
+      "HR Managers",
+      "Sales Managers and Executives",
+      "Operation Managers",
+      "Entrepreneurs and Business owners",
+      "Engineers, Legal Officers",
+      "Other professionals and interested parties"
+    ],
+    "highlights": [
+      "What is Marketing?",
+      "Difference between Marketing & sales",
+      "Marketing process",
+      "What can be marketed?",
+      "Selecting Target Markets and positioning products."
+    ]
+  },
+  {
+    "id": "finance-non-finance",
+    "title": "Finance for Non-Finance Professionals",
+    "category": "professional",
+    "duration": "1 Day (Masterclass)",
+    "instructor": "Chartered Accountant & Finance Director",
+    "description": "Finance plays a critical role in every organization, influencing planning, decision making and long-term sustainability. This practical one-day training programme is designed to equip non-finance managers with the essential financial knowledge required to understand numbers, interpret financial information and make sound decisions in their daily roles. The session simplifies financial concepts through real examples and helps participants gain confidence in working with financial data.",
+    "objectives": [
+      "Understand the fundamental concepts and language of business finance",
+      "Interpret financial statements such as the Income Statement, Balance Sheet and Cash Flow Statement",
+      "Recognize the financial impact of day-to-day business decisions",
+      "Apply basic financial ratios to assess organizational performance",
+      "Improve budgeting and cost-control decision making",
+      "Strengthen communication with finance teams and senior management"
+    ],
+    "for": [
+      "Marketing and Sales Managers",
+      "HR Managers",
+      "Operations and Supply Chain Managers",
+      "Project Managers and Coordinators",
+      "Entrepreneurs and Business Owners",
+      "Engineers, Administrators and Legal Officers",
+      "Any professional who handles budgets or makes operational decisions"
+    ],
+    "highlights": [
+      "Understanding the role of finance in business",
+      "Key financial statements and how they work",
+      "Costs, revenues and profit: what every manager must know",
+      "Ratio analysis for non-finance professionals",
+      "Budgeting, forecasting and cost control",
+      "How everyday decisions affect company financials"
+    ]
+  },
+  {
+    "id": "labour-law",
+    "title": "Labour Law for Everyone",
+    "category": "professional",
+    "duration": "1 Day (Masterclass)",
+    "instructor": "Legal Counsel & Employment Law Attorney",
+    "description": "Understanding labour law is essential for creating a fair, compliant and well-managed workplace. This practical one-day training programme provides a clear and accessible overview of the key principles of Sri Lankan labour law for managers, supervisors and professionals. The session simplifies complex legal requirements and focuses on the essential rules, rights and obligations that organizations must follow. Participants will gain a strong working knowledge of employment regulations, helping them handle HR matters confidently and avoid costly compliance issues.",
+    "objectives": [
+      "Understand the core principles of Sri Lankan labour law",
+      "Recognize employer and employee rights and obligations",
+      "Apply regulations related to hiring, termination and contract management",
+      "Navigate leave entitlements, working hours and statutory benefits",
+      "Handle disciplinary procedures in a legally compliant manner",
+      "Strengthen decision making and documentation related to HR practices"
+    ],
+    "for": [
+      "HR Managers and Executives",
+      "Line Managers and Supervisors",
+      "Entrepreneurs and Business Owners",
+      "Administrators and Office Managers",
+      "Project Managers and Coordinators",
+      "Anyone involved in managing people or HR processes"
+    ],
+    "highlights": [
+      "Overview of Sri Lankan labour regulations",
+      "Types of employment and contract requirements",
+      "Working hours, leave and statutory entitlements",
+      "Termination procedures and legal considerations",
+      "Disciplinary actions and documentation",
+      "Avoiding common compliance mistakes"
+    ]
+  },
+  {
+    "id": "business-analytics-sinhala",
+    "title": "Business Analytics in Sinhala",
+    "category": "professional",
+    "duration": "1 Day (Masterclass)",
+    "instructor": "Industry Analytics Consultant",
+    "description": "Business analytics is now essential for making informed decisions, improving performance and staying competitive. This practical one-day training programme, delivered entirely in Sinhala, helps professionals understand how to use data effectively to support day-to-day management activities. The session explains key analytical concepts in simple language and demonstrates how data can be used to solve business problems, identify trends and guide strategic decisions. Participants will learn through examples, case studies and hands-on demonstrations suitable for all skill levels.",
+    "objectives": [
+      "Understand the fundamentals of business analytics and its importance",
+      "Learn how to interpret basic data, trends and performance indicators",
+      "Use simple analytical tools to support business decision making",
+      "Identify insights that improve operations, marketing, finance and HR outcomes",
+      "Build confidence in using data to communicate findings and recommendations",
+      "Apply practical techniques relevant to real business environments"
+    ],
+    "for": [
+      "Managers and Executives in any industry",
+      "Entrepreneurs and Small Business Owners",
+      "Sales, Marketing and Operations Staff",
+      "HR and Administration Professionals",
+      "Students and early-career professionals seeking analytical skills",
+      "Anyone who prefers learning analytics in Sinhala"
+    ],
+    "highlights": [
+      "Introduction to business analytics",
+      "Understanding data, KPIs and performance dashboards",
+      "Identifying patterns and trends for better decisions",
+      "Using basic analytical tools and techniques",
+      "Practical examples from Sri Lankan business contexts",
+      "Presenting simple insights with clarity"
+    ]
+  },
+  {
+    "id": "event-success",
+    "title": "Event Success Formula (Event Management Basics)",
+    "category": "professional",
+    "duration": "1 Day (Masterclass)",
+    "instructor": "Senior Event Director",
+    "description": "Successful events do not happen by chance. They require structured planning, creative thinking and efficient coordination. This practical one-day training programme provides a clear introduction to the fundamentals of event management for individuals and teams involved in planning corporate, social or promotional events. The session covers the full event lifecycle, helping participants understand how to design concepts, manage logistics, coordinate stakeholders and deliver memorable experiences. Real examples and practical tips are used throughout, making the content easy to apply in day-to-day roles.",
+    "objectives": [
+      "Understand the essential stages of event planning and execution",
+      "Develop event concepts that align with objectives and target audiences",
+      "Manage budgets, suppliers and logistical arrangements",
+      "Identify risks and implement effective contingency planning",
+      "Coordinate teams and stakeholders for smooth event delivery",
+      "Evaluate event performance and gather feedback for improvement"
+    ],
+    "for": [
+      "Marketing and Corporate Communication Teams",
+      "HR and Administration Staff",
+      "Front Office and Guest Relations Executives",
+      "Entrepreneurs and Small Business Owners",
+      "Students and early-career professionals interested in event management",
+      "Anyone involved in organizing corporate or social events"
+    ],
+    "highlights": [
+      "Understanding the event planning process",
+      "Setting objectives and defining target audiences",
+      "Creating event concepts and themes",
+      "Supplier management and budget control",
+      "Event logistics and on-site coordination",
+      "Risk management and contingency planning",
+      "Post-event evaluation and reporting"
+    ]
+  },
+  {
+    "id": "strategy-bootcamp",
+    "title": "Strategy Boot Camp for Entrepreneurs",
+    "category": "professional",
+    "duration": "1 Day (Intensive)",
+    "instructor": "Corporate Strategist & Venture Builder",
+    "description": "Building a business requires more than passion. It demands clear strategy, sharp decision making and the ability to adapt in a competitive environment. This intensive one-day boot camp is designed to help entrepreneurs understand the core principles of strategy and apply them to real business challenges. The session focuses on practical frameworks, real examples and structured exercises that guide participants to think strategically, identify opportunities and strengthen their business direction. By the end of the programme, entrepreneurs will have a clearer roadmap and improved confidence in steering their ventures toward sustainable growth.",
+    "objectives": [
+      "Understand the fundamentals of business strategy and strategic thinking",
+      "Assess internal strengths and external market conditions effectively",
+      "Identify strategic opportunities, competitive advantages and risks",
+      "Develop clear value propositions and positioning for the business",
+      "Make informed decisions on growth, diversification and resource allocation",
+      "Build a practical strategic roadmap for short- and medium-term progress"
+    ],
+    "for": [
+      "Entrepreneurs and startup founders",
+      "Small and medium business owners",
+      "Managers preparing to launch new business units",
+      "Professionals transitioning into entrepreneurship",
+      "Anyone involved in developing business strategy or growth plans"
+    ],
+    "highlights": [
+      "What strategy really means in a business context",
+      "Understanding customers, competition and market dynamics",
+      "Business models and value proposition design",
+      "Strategic tools such as SWOT, PESTEL and Porter's Five Forces",
+      "Growth strategies and competitive positioning",
+      "Turning strategy into actionable plans",
+      "Case studies and practical exercises for real businesses"
+    ]
+  }
+]

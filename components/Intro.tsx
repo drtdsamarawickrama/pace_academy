@@ -9,7 +9,7 @@ export default function Intro() {
     visible: { 
       y: 0, 
       opacity: 1,
-      transition: { duration: 0.6, ease: [0.16, 1, 0.3, 1] } 
+      transition: { duration: 0.6, ease: [0.16, 1, 0.3, 1] as const } 
     }
   };
 
@@ -59,7 +59,7 @@ export default function Intro() {
               variants={fadeInUp}
               className="bg-white rounded-2xl border border-slate-100 p-6 shadow-sm hover:shadow-md transition-all space-y-4"
             >
-              <div className="flex items-center gap-3">
+              <div className="flex items-center gap-3 ">
                 <div className="inline-flex rounded-xl bg-brand-light p-2.5 text-brand-secondary">
                   <BookOpen className="h-5 w-5" />
                 </div>

@@ -68,11 +68,11 @@ export default function Hero() {
             return (
               <div
                 key={index}
-                className={`absolute inset-0 w-full h-full flex items-center bg-gradient-to-br ${slide.bgClass} transition-opacity duration-1000 ease-in-out ${isActive ? "opacity-100 z-10" : "opacity-0 z-0"
+                className={`absolute inset-0 w-full h-full flex items-center bg-linear-to-br ${slide.bgClass} transition-opacity duration-1000 ease-in-out ${isActive ? "opacity-100 z-10" : "opacity-0 z-0"
                   }`}
               >
                 {/* Background abstract patterns */}
-                <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-[size:24px_24px] pointer-events-none" />
+                <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-size-[24px_24px] pointer-events-none" />
                 <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_-10%,#3b82f61a,transparent)] pointer-events-none" />
 
                 <div className="mx-auto max-w-7xl px-6 sm:px-8 w-full z-20">
@@ -86,7 +86,7 @@ export default function Hero() {
                     {/* Headline */}
                     <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl leading-tight">
                       {slide.title.split(slide.highlight)[0]}
-                      <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-white block sm:inline">
+                      <span className="text-transparent bg-clip-text bg-linear-to-r from-brand-accent to-white block sm:inline">
                         {slide.highlight}
                       </span>
                       {slide.title.split(slide.highlight)[1]}

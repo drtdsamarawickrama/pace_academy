@@ -56,10 +56,11 @@ export default function FeatureCards() {
                     const circleColor = isDark ? "bg-white/10" : "bg-brand-secondary/5";
                     const hrColor = isDark ? "bg-white/20" : "bg-brand-primary/10";
 
+                    // Added 'group' class to parent to trigger child group-hover animations on icon hover
                     return (
                         <div
                             key={card.id}
-                            className={`relative overflow-hidden rounded-2xl p-6 shadow-xl flex flex-col justify-between min-h-[220px] transition-all duration-300 hover:-translate-y-2 ${card.containerClass}`}
+                            className={`relative overflow-hidden rounded-2xl p-6 shadow-xl flex flex-col justify-between min-h-[220px] transition-all duration-300 hover:-translate-y-2 group ${card.containerClass}`}
                         >
                             {/* Decorative background circles (කැපී පෙනෙන වෘත්තාකාර හැඩතල) */}
                             <div className={`absolute -top-12 -right-12 w-36 h-36 rounded-full pointer-events-none ${circleColor}`} />
@@ -67,7 +68,7 @@ export default function FeatureCards() {
 
                             <div className="space-y-4 relative z-10">
                                 <div className={`inline-flex rounded-xl p-2.5 ${card.iconWrapperClass}`}>
-                                    <Icon className="h-6 w-6" />
+                                   <Icon className="h-6 w-6 transition-transform duration-300 group-hover:scale-120 group-hover:rotate-6" />
                                 </div>
                                 <div>
                                     <h3 className={`text-lg font-bold ${card.titleClass}`}>{card.title}</h3>

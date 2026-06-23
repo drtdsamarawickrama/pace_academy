@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 export default function Contact() {
   return (
     <section className="bg-brand-primary py-16 lg:py-20 text-white relative overflow-hidden">
-      <div className="absolute top-0 left-0 -z-10 h-full w-full opacity-10 bg-[radial-gradient(#3b82f6_1px,transparent_1px)] [background-size:16px_16px]" />
+      <div className="absolute top-0 left-0 -z-10 h-full w-full opacity-10 bg-[radial-gradient(#3b82f6_1px,transparent_1px)] bg-size-[16px_16px]" />
       <div className="mx-auto max-w-4xl px-6 sm:px-8 text-center space-y-6">
         <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Take the Next Step in Your Career</h2>
         <p className="text-lg text-slate-300 max-w-xl mx-auto">

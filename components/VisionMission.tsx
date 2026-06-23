@@ -9,7 +9,17 @@ export default function VisionMission() {
     visible: { 
       y: 0, 
       opacity: 1,
-      transition: { duration: 0.6, ease: [0.16, 1, 0.3, 1] } 
+      transition: { duration: 0.6, ease: [0.16, 1, 0.3, 1] as const } 
+    }
+  };
+
+  // Stagger entry animations for child cards
+  const containerVariants = {
+    hidden: {},
+    visible: {
+      transition: {
+        staggerChildren: 0.15
+      }
     }
   };
 
@@ -19,7 +29,8 @@ export default function VisionMission() {
         <motion.div 
           initial="hidden"
           whileInView="visible"
-          viewport={{ once: true, margin: "-100px" }}
+          viewport={{ once: true, margin: "-40px" }}
+          variants={containerVariants}
           className="grid grid-cols-1 md:grid-cols-2 gap-8"
         >
           
@@ -33,9 +44,23 @@ export default function VisionMission() {
             <div className="absolute -left-16 -bottom-16 w-48 h-48 bg-white/5 rounded-full blur-2xl pointer-events-none" />
 
             <div className="space-y-5 relative z-10">
-              {/* Badge */}
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/10 px-3.5 py-1.5 text-[10px] font-bold tracking-widest uppercase text-brand-accent">
-                <Eye className="h-3.5 w-3.5" /> OUR VISION
+              {/* Badge with pulsing round wave animation */}
+              <span className="relative inline-flex items-center gap-1.5 rounded-full bg-white/15 border border-white/10 px-3.5 py-1.5 text-[10px] font-bold tracking-widest uppercase text-white">
+                <Eye className="h-3.5 w-3.5 text-brand-accent relative z-10" /> 
+                <span className="relative z-10">OUR VISION</span>
+                {/* Pulsing round wave (ripple) */}
+                <motion.span
+                  animate={{
+                    scale: [1, 1.12, 1.22],
+                    opacity: [0.5, 0.2, 0],
+                  }}
+                  transition={{
+                    duration: 2.5,
+                    repeat: Infinity,
+                    ease: "easeOut",
+                  }}
+                  className="absolute inset-0 rounded-full bg-white/30 pointer-events-none"
+                />
               </span>
 
               {/* Title & Icon */}
@@ -72,16 +97,30 @@ export default function VisionMission() {
           {/* Card 2: Our Mission (Royal Blue to Deep Blue Gradient) */}
           <motion.div 
             variants={fadeInUp}
-            className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand-secondary to-blue-800 p-8 md:p-10 text-white shadow-xl flex flex-col justify-between min-h-[420px] border border-white/5"
+            className="relative overflow-hidden rounded-3xl bg-linear-to-br from-brand-secondary to-blue-800 p-8 md:p-10 text-white shadow-xl flex flex-col justify-between min-h-[420px] border border-white/5"
           >
             {/* Soft decorative background circles */}
             <div className="absolute -right-16 -top-16 w-48 h-48 bg-white/10 rounded-full blur-2xl pointer-events-none" />
             <div className="absolute -left-16 -bottom-16 w-48 h-48 bg-brand-primary/20 rounded-full blur-2xl pointer-events-none" />
 
             <div className="space-y-5 relative z-10">
-              {/* Badge */}
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/10 px-3.5 py-1.5 text-[10px] font-bold tracking-widest uppercase text-brand-accent">
-                <Target className="h-3.5 w-3.5" /> OUR MISSION
+              {/* Badge with pulsing round wave animation */}
+              <span className="relative inline-flex items-center gap-1.5 rounded-full bg-white/15 border border-white/10 px-3.5 py-1.5 text-[10px] font-bold tracking-widest uppercase text-white">
+                <Target className="h-3.5 w-3.5 text-brand-accent relative z-10" /> 
+                <span className="relative z-10">OUR MISSION</span>
+                {/* Pulsing round wave (ripple) */}
+                <motion.span
+                  animate={{
+                    scale: [1, 1.12, 1.22],
+                    opacity: [0.5, 0.2, 0],
+                  }}
+                  transition={{
+                    duration: 2.5,
+                    repeat: Infinity,
+                    ease: "easeOut",
+                  }}
+                  className="absolute inset-0 rounded-full bg-white/30 pointer-events-none"
+                />
               </span>
 
               {/* Title & Icon */}

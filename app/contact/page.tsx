@@ -3,21 +3,9 @@
 import { Suspense, useState, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
 import { Mail, Phone, MapPin, Send, CheckCircle } from "lucide-react";
+import courses from "@/data/courses.json";
 
-const courseList = [
-  { id: "research-foundations", title: "Mastering Research Foundations" },
-  { id: "quantitative-research", title: "Quantitative Research: Tools & Techniques" },
-  { id: "qualitative-research", title: "Mastering Qualitative Research" },
-  { id: "spss-mastery", title: "Hands-On SPSS: Basics to Advanced" },
-  { id: "nvivo-mastery", title: "NVivo Mastery for Qualitative Data" },
-  { id: "smartpls", title: "SmartPLS for Research" },
-  { id: "marketing-non-marketing", title: "Marketing for Non-Marketing Practitioners" },
-  { id: "finance-non-finance", title: "Finance for Non-Finance Professionals" },
-  { id: "labour-law", title: "Labour Law for Everyone" },
-  { id: "business-analytics-sinhala", title: "Business Analytics in Sinhala" },
-  { id: "event-success", title: "Event Success Formula (Event Management)" },
-  { id: "strategy-bootcamp", title: "Strategy Boot Camp for Entrepreneurs" }
-];
+const courseList = courses.map((c) => ({ id: c.id, title: c.title }));
 
 function ContactFormContent() {
   const searchParams = useSearchParams();
@@ -223,7 +211,26 @@ function ContactFormContent() {
 export default function Contact() {
   return (
     <Suspense fallback={<div className="text-center py-20 text-slate-500 font-semibold">Loading Page Content...</div>}>
-      <ContactFormContent />
+      <div className="flex flex-col w-full min-h-screen bg-slate-50/50">
+        
+        {/* Page Header */}
+        <section className="relative w-full h-[420px] flex items-center justify-center text-center overflow-hidden bg-brand-primary text-white">
+          <div className="absolute inset-0 bg-linear-to-r from-brand-primary to-brand-secondary opacity-90" />
+          {/* Background abstract patterns to match Hero slider */}
+          <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-size-[24px_24px] pointer-events-none" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_-10%,#3b82f61a,transparent)] pointer-events-none" />
+          
+          <div className="relative mx-auto max-w-4xl px-6 sm:px-8 space-y-4 z-10">
+            <span className="text-sm font-semibold uppercase tracking-wider text-brand-accent">Get in Touch</span>
+            <h1 className="text-3xl font-extrabold tracking-tight sm:text-5xl">Contact Us</h1>
+            <p className="text-lg text-slate-300 max-w-xl mx-auto">
+              Reach out to PACE Academy for registrations, support, and corporate training inquiries.
+            </p>
+          </div>
+        </section>
+
+        <ContactFormContent />
+      </div>
     </Suspense>
   );
 }

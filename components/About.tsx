@@ -59,7 +59,7 @@ export default function About() {
     visible: { 
       y: 0, 
       opacity: 1,
-      transition: { duration: 0.6, ease: [0.16, 1, 0.3, 1] } 
+      transition: { duration: 0.6, ease: [0.16, 1, 0.3, 1] as const } 
     }
   };
 
@@ -91,7 +91,7 @@ export default function About() {
         </motion.div>
 
         {/* 2. TOP GRID (Large blue box & Small logo box) */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8">
           {/* Left Large Card (Navy Blue) */}
           <motion.div 
             variants={fadeInUp}
@@ -127,17 +127,17 @@ export default function About() {
           {/* Right Small Card (Royal Blue to Navy Gradient) */}
           <motion.div 
             variants={fadeInUp}
-            className="lg:col-span-4 rounded-3xl bg-gradient-to-br from-brand-secondary to-brand-primary p-8 text-white shadow-xl flex flex-col justify-center items-center text-center relative overflow-hidden border border-white/5 min-h-[320px]"
+            className="lg:col-span-4 rounded-3xl bg-linear-to-br from-brand-secondary to-brand-primary p-8 text-white shadow-xl flex flex-col justify-center items-center text-center relative overflow-hidden border border-white/5 min-h-[320px]"
           >
             <div className="absolute -left-16 -bottom-16 w-48 h-48 bg-white/5 rounded-full blur-2xl pointer-events-none" />
             
-            <div className="bg-white/10 border border-white/15 backdrop-blur-sm p-6 rounded-2xl mb-4 relative z-10 flex items-center justify-center w-24 h-24">
+            <div className="bg-white p-4 rounded-3xl mb-5 relative z-10 flex items-center justify-center w-28 h-28 shadow-lg">
               <Image
                 src="/logo.jpg"
                 alt="PACE Academy"
-                width={120}
-                height={120}
-                className="h-10 w-auto object-contain brightness-0 invert"
+                width={100}
+                height={100}
+                className="h-auto w-full object-contain rounded-xl"
               />
             </div>
             <h4 className="font-extrabold text-xl relative z-10">PACE Academy</h4>
