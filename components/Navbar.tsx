@@ -128,14 +128,14 @@ export default function Navbar() {
         <div className="mx-auto max-w-7xl px-6 sm:px-8 flex justify-center">
           <div className="flex items-center gap-6 lg:gap-10">
             {navLinks.map((link) => {
-              const isActive = pathname === link.href;
+              const isActive = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href);
               return (
                 <Link
                   key={link.name}
                   href={link.href}
-                  className={`text-sm font-semibold tracking-wide uppercase transition-colors hover:text-brand-secondary ${isActive
-                    ? "text-brand-primary border-b-2 border-brand-primary pb-1"
-                    : "text-slate-600 hover:border-b-2 hover:border-gray-300 hover:pb-1"
+                  className={`text-sm font-semibold tracking-wide uppercase transition-colors hover:text-brand-secondary border-b-2 pb-1 ${isActive
+                    ? "text-brand-primary border-brand-primary"
+                    : "text-slate-600 border-transparent hover:border-gray-300"
                     }`}
                 >
                   {link.name}
@@ -172,14 +172,14 @@ export default function Navbar() {
               {/* Navigation Links in Sticky view (Desktop Only) */}
               <div className="hidden md:flex items-center gap-9">
                 {navLinks.map((link) => {
-                  const isActive = pathname === link.href;
+                  const isActive = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href);
                   return (
                     <Link
                       key={link.name}
                       href={link.href}
-                      className={`text-xs sm:text-sm font-bold tracking-wide uppercase transition-colors hover:text-brand-secondary ${isActive
-                        ? "text-brand-primary border-b-2 border-brand-primary pb-0.5"
-                        : "text-slate-600 hover:border-b-2 hover:border-gray-300 hover:pb-0.5"
+                      className={`text-xs sm:text-sm font-bold tracking-wide uppercase transition-colors hover:text-brand-secondary border-b-2 pb-0.5 ${isActive
+                        ? "text-brand-primary border-brand-primary"
+                        : "text-slate-600 border-transparent hover:border-gray-300"
                         }`}
                     >
                       {link.name}
@@ -228,7 +228,7 @@ export default function Navbar() {
               }`}
           >
             {navLinks.map((link) => {
-              const isActive = pathname === link.href;
+              const isActive = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href);
               return (
                 <Link
                   key={link.name}
