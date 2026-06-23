@@ -103,7 +103,7 @@ export default function Navbar() {
           {/* Right Action button (Only visible on Desktop) */}
           <div className="hidden md:block">
             <Link
-              href="/contact"
+              href="/register"
               className="inline-flex items-center justify-center gap-1.5 rounded-full bg-brand-secondary px-5 py-2 text-sm font-semibold text-white transition-all hover:bg-brand-primary"
             >
               Enroll Now
@@ -193,7 +193,7 @@ export default function Navbar() {
                 {/* Desktop CTA */}
                 <div className="hidden md:block">
                   <Link
-                    href="/contact"
+                    href="/register"
                     className="inline-flex items-center justify-center gap-1 rounded-full bg-brand-secondary px-4 py-1.5 text-xs font-bold text-white transition-all hover:bg-brand-primary"
                   >
                     Enroll Now
@@ -243,7 +243,7 @@ export default function Navbar() {
             })}
             <div className="pt-4 border-t border-gray-100">
               <Link
-                href="/contact"
+                href="/register"
                 onClick={() => setIsOpen(false)}
                 className="flex w-full items-center justify-center gap-2 rounded-full bg-brand-secondary px-4 py-3 text-base font-semibold text-white shadow-sm transition-colors hover:bg-brand-primary"
               >

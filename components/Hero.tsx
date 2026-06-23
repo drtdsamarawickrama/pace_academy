@@ -31,7 +31,7 @@ const slides = [
     highlight: "Real-World Skills",
     subtitle: "Learn directly from qualified state university lecturers and senior industry leaders with 100% practical, hands-on projects.",
     btnText: "Enroll Now",
-    btnLink: "/contact",
+    btnLink: "/register",
     icon: Award,
     badge: "100% Practical Orientation",
     bgClass: "from-brand-secondary via-slate-900 to-brand-primary"

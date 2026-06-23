@@ -12,7 +12,7 @@ export default function Contact() {
         </p>
         <div className="pt-4 flex flex-wrap justify-center gap-4">
           <Link
-            href="/contact"
+            href="/register"
             className="inline-flex items-center gap-2 rounded-full bg-brand-secondary px-8 py-4 text-base font-semibold text-white shadow-lg hover:bg-white hover:text-brand-primary transition-all"
           >
             Enroll in a Course

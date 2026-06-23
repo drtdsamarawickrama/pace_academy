@@ -194,7 +194,7 @@ export default function Courses() {
                         </Link>
 
                         <Link
-                          href={`/contact?course=${course.id}`}
+                          href={`/register?course=${course.id}`}
                           className="inline-flex items-center gap-1.5 rounded-full bg-brand-secondary hover:bg-brand-primary text-white text-xs font-bold px-4 py-2 shadow-sm transition-all"
                         >
                           Enroll Now

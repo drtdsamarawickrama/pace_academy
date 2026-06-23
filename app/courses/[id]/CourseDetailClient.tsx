@@ -170,7 +170,7 @@ export default function CourseDetailClient({ course }: { course: Course }) {
               <ul className="grid grid-cols-1 gap-3.5">
                 {course.objectives.map((obj, i) => (
                   <li key={i} className="flex items-start gap-3 text-slate-600">
-                    <div className="mt-0.5 flex h-5.5 w-5.5 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-emerald-400 to-emerald-600 text-white shadow-sm shadow-emerald-500/30">
+                    <div className="mt-0.5 flex h-5.5 w-5.5 shrink-0 items-center justify-center rounded-full bg-linear-to-br from-emerald-400 to-emerald-600 text-white shadow-sm shadow-emerald-500/30">
                       <Check className="h-3.5 w-3.5 stroke-[3.5]" />
                     </div>
                     <span className="text-sm md:text-base leading-relaxed">{obj}</span>
@@ -272,7 +272,7 @@ export default function CourseDetailClient({ course }: { course: Course }) {
               {/* Registration Buttons */}
               <div className="space-y-3 pt-2">
                 <Link
-                  href={`/contact?course=${course.id}`}
+                  href={`/register?course=${course.id}`}
                   className="w-full flex items-center justify-center gap-2 rounded-xl bg-brand-secondary hover:bg-brand-primary text-white text-sm font-extrabold py-3.5 shadow-sm transition-all group"
                 >
                   Enroll / Register Now
