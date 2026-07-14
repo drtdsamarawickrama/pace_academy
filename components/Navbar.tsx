@@ -29,8 +29,8 @@ export default function Navbar() {
     { name: "Home Page", href: "/" },
     { name: "About Us", href: "/about" },
     { name: "Master Classes", href: "/courses" },
-    { name: "Resources", href: "/resources" },
-    { name: "Admission", href: "/admission" },
+    // { name: "Resources", href: "/resources" },
+    // { name: "Admission", href: "/admission" },
     { name: "Contact Us", href: "/contact" },
   ];
 
