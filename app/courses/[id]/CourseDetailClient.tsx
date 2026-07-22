@@ -271,8 +271,9 @@ export default function CourseDetailClient({ course }: { course: Course }) {
 
               {/* Registration Buttons */}
               <div className="space-y-3 pt-2">
+                {/* Link to contact page with course details pre-selected */}
                 <Link
-                  href={`/register?course=${course.id}`}
+                  href={`/contact?course=${course.id}`}
                   className="w-full flex items-center justify-center gap-2 rounded-xl bg-brand-secondary hover:bg-brand-primary text-white text-sm font-extrabold py-3.5 shadow-sm transition-all group"
                 >
                   Enroll / Register Now

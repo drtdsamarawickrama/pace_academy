@@ -52,13 +52,14 @@ export default function Header() {
 
         {/* CTA Button */}
         <div className="hidden md:block">
-          <Link
-            href="/register"
+          {/* LMS Login button linking to Moodle portal */}
+          <a
+            href="https://moodle.paceacademy.lk/login/index.php"
             className="inline-flex items-center justify-center gap-2 rounded-full bg-brand-secondary px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-brand-primary hover:shadow"
           >
-            Enroll Now
+            LMS Login
             <ArrowRight className="h-4 w-4" />
-          </Link>
+          </a>
         </div>
 
         {/* Mobile menu button */}
@@ -91,14 +92,15 @@ export default function Header() {
             );
           })}
           <div className="pt-4 border-t border-gray-100">
-            <Link
-              href="/register"
+            {/* Mobile menu LMS Login button */}
+            <a
+              href="https://moodle.paceacademy.lk/login/index.php"
               onClick={() => setIsOpen(false)}
               className="flex w-full items-center justify-center gap-2 rounded-full bg-brand-secondary px-4 py-3 text-base font-semibold text-white shadow-sm transition-colors hover:bg-brand-primary"
             >
-              Enroll Now
+              LMS Login
               <ArrowRight className="h-5 w-5" />
-            </Link>
+            </a>
           </div>
         </div>
       )}

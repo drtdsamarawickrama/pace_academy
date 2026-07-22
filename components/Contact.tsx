@@ -11,11 +11,12 @@ export default function Contact() {
           Reserve your seat in our upcoming masterclasses and get training from qualified university lecturers and senior industry leaders.
         </p>
         <div className="pt-4 flex flex-wrap justify-center gap-4">
+          {/* Link changed from /register to /contact to collect student inquiries */}
           <Link
-            href="/register"
+            href="/contact"
             className="inline-flex items-center gap-2 rounded-full bg-brand-secondary px-8 py-4 text-base font-semibold text-white shadow-lg hover:bg-white hover:text-brand-primary transition-all"
           >
-            Enroll in a Course
+            Contact Us to Enroll
             <ArrowRight className="h-5 w-5" />
           </Link>
           <Link

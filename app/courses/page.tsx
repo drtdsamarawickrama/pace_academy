@@ -199,8 +199,9 @@ export default function Courses() {
                           <ArrowRight className="h-4 w-4" />
                         </Link>
 
+                        {/* Link to contact page with course details pre-selected */}
                         <Link
-                          href={`/register?course=${course.id}`}
+                          href={`/contact?course=${course.id}`}
                           className="inline-flex items-center gap-1.5 rounded-full bg-brand-secondary hover:bg-brand-primary text-white text-xs font-bold px-4 py-2 shadow-sm transition-all"
                         >
                           Enroll Now
